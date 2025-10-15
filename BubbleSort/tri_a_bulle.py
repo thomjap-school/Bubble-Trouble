@@ -1,7 +1,7 @@
 import random
 
 
-def lire_un_fichier(nom: str = nombre.txt):
+def lire_un_fichier(nom: str = "nombre.txt"):
     try:
         with open(nom, "r") as f:
             contenu = f.read.strip()
@@ -54,4 +54,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-()
